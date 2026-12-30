@@ -26,6 +26,24 @@
 		"TwoFactor": "Two Factor",
 		"Optional": "Optional",
 		"Disabled": "Disabled",
-		"Forced": "Forced"
+		"Forced": "Forced",
+		"ValueSource:Default": "Varsayılan",
+		"ValueSource:Configuration": "Yapılandırma",
+		"ValueSource:InheritedFromHost": "Host'tan devralındı",
+		"ValueSource:Global": "Genel",
+		"ValueSource:Tenant": "Tenant",
+		"ValueSource:User": "Kullanıcı",
+		"ValueSource:SetHere": "Burada ayarlandı",
+		"ValueSource:NotSet": "Ayarlanmadı",
+		"ValueSource:Title": "Değerin kaynağı",
+		"ResetSetting": "Sıfırla",
+		"ResetSettingConfirm": "'{0}' ayarı, değerini yeniden devralması için sıfırlansın mı?",
+		"ShowValue": "Değeri göster",
+		"HideValue": "Değeri gizle",
+		"EncryptedValueKept": "Bir değer ayarlanmış. Korumak için bu kutuyu boş bırakın.",
+		"EncryptedValueNotSet": "Ayarlanmış bir değer yok.",
+		"Validation:Number": "{0} bir tam sayı olmalıdır.",
+		"Validation:Date": "{0} geçerli bir tarih olmalıdır.",
+		"Validation:DateTime": "{0} geçerli bir tarih ve saat olmalıdır."
 	}
 }
