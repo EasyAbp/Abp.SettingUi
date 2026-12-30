@@ -26,6 +26,24 @@
         "TwoFactor": "Dois Fatores",
         "Optional": "Opcional",
         "Disabled": "Desativado",
-        "Forced": "Forçado"
+        "Forced": "Forçado",
+        "ValueSource:Default": "Padrão",
+        "ValueSource:Configuration": "Configuração",
+        "ValueSource:InheritedFromHost": "Herdado do host",
+        "ValueSource:Global": "Global",
+        "ValueSource:Tenant": "Inquilino",
+        "ValueSource:User": "Usuário",
+        "ValueSource:SetHere": "Definido aqui",
+        "ValueSource:NotSet": "Não definido",
+        "ValueSource:Title": "De onde vem o valor",
+        "ResetSetting": "Redefinir",
+        "ResetSettingConfirm": "Redefinir '{0}' para que volte a herdar o seu valor?",
+        "ShowValue": "Mostrar o valor",
+        "HideValue": "Ocultar o valor",
+        "EncryptedValueKept": "Um valor está definido. Deixe este campo vazio para mantê-lo.",
+        "EncryptedValueNotSet": "Nenhum valor está definido.",
+        "Validation:Number": "{0} deve ser um número inteiro.",
+        "Validation:Date": "{0} deve ser uma data válida.",
+        "Validation:DateTime": "{0} deve ser uma data e hora válidas."
     }
 }
